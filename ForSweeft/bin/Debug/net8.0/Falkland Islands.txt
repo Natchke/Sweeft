@@ -1,0 +1,5 @@
+Region: Americas
+Subregion: South America
+Lat/Lng: -51.75, -59
+Area: 12173
+Population: 2563
